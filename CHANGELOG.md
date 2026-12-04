@@ -3,6 +3,12 @@
 Notable changes to npyquick, newest first. Versions before 0.1.5 are described
 on the [GitHub Releases](https://github.com/LiukDiihMieu/npyquick/releases) page.
 
+## 0.1.6 (2026-12-04)
+
+- **Image toolbar.** Use Line profile to inspect values along a line, or Rectangle ROI to measure the size, mean, standard deviation, minimum and maximum of a selected region. Click the active tool again to return to panning. The app remembers your choice between sessions.
+- **Smoother image interaction.** Panning large images and dragging a profile endpoint require less redrawing. The profile curve updates as you drag.
+- **Update notifications.** The Windows installer and Linux AppImage check for new stable releases and show a link when one is available. You can check manually or turn off automatic checks in the Help menu.
+
 ## 0.1.5 (2026-11-12)
 
 ### Added
